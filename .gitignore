@@ -1,0 +1,9 @@
+__pycache__/
+*.py[cod]
+.venv/
+.env
+.streamlit/secrets.toml
+production.db
+production.db-shm
+production.db-wal
+*.xlsx
